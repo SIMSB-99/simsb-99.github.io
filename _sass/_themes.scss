@@ -481,6 +481,18 @@ b {
   box-shadow: 0 0 0 1px currentColor;
 }
 
+.project-publication-details {
+  margin-bottom: 0;
+}
+
+.project-publication-details + p {
+  margin-top: 0;
+}
+
+.project-publication-details .project-author-self {
+  text-decoration: underline;
+}
+
 .news [hidden] {
   display: none !important;
 }

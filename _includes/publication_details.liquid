@@ -1,8 +1,9 @@
 {% assign publication = site.data.publications[page.publication_key] %}
 {% if publication %}
-<p>
+<p class="project-publication-details">
   <strong>Publication:</strong> {{ publication.title | escape }}<br>
-  <strong>Authors:</strong> {{ publication.authors | join: ', ' | escape }}<br>
+  <strong>Authors:</strong>
+  {% for author in publication.authors %}{% if author == site.title or site.data.seo_identity.alternate_names contains author %}<span class="project-author-self">{{ author | escape }}</span>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}<br>
   <strong>Venue:</strong> {{ publication.venue | escape }}, {{ publication.year | escape }}{% if publication.volume %}, volume {{ publication.volume | escape }}{% endif %}{% if publication.issue %}, issue {{ publication.issue | escape }}{% endif %}, pages {{ publication.firstpage | escape }}–{{ publication.lastpage | escape }}
 </p>
 {% endif %}
