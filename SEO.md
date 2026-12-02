@@ -75,3 +75,40 @@ Approved alternate names: **Syed Ibrahim Bukhari**, **Ibrahim Bukhari**, and
 Only search metadata and identity markup are included. Sitemap cleanup,
 additional visible internal links, external-profile edits, and other SEO work
 remain separate proposals requiring authorization.
+
+## Scholarly publication pages (December 2026)
+
+- Four published-paper projects set `publication_key` to their exact BibTeX key.
+  The shared bibliography layout finds these projects and links publication titles
+  to them on both the homepage and Publications page. Unassociated entries retain
+  their existing plain titles; hidden projects are not linked.
+- `_data/publications.json` holds plain-text published titles, complete author
+  lists in publication order, publication years, venues, page ranges, and DOIs.
+  Keep it synchronized with `_bibliography/papers.bib` and project citations.
+  Preserve published author names, including Ibrahim Bukhari on Visceral Interfaces.
+  This explicit data avoids relying on undocumented bibliography objects in the
+  theme's head includes. Do not add hidden or unpublished work automatically.
+- `_includes/publication_details.liquid` renders Publication, Authors, and Venue
+  in the existing bold-label format above Topics. DOI/PDF links remain under
+  Resources. Existing Abstract text and truncated project-tile summaries are retained.
+- `_includes/scholarly_metadata.liquid` emits escaped single-paper `citation_*`
+  tags only for associated projects. Approved general SEO titles remain separate.
+  Directory pages and the homepage must not receive single-paper citation tags.
+- Maintain each paper PDF only in `assets/pdf/`. Publication data records
+  `source_pdf`, `pdf_url`, `project_url`, and `legacy_project_url`. The four
+  project permalinks use their existing slugs with a trailing slash. After Jekyll,
+  `.github/scripts/publish-project-pdfs.cjs` copies each source beside its generated
+  project index and checks byte equality with the retained central PDF. Never edit
+  generated copies. PDF buttons/resources and `citation_pdf_url` use the new path.
+- The same CI step writes HTML refresh redirects at the old project .html URLs,
+  with canonical links and a visible fallback link. These are client-side redirects,
+  not HTTP 301 responses. Old /assets/pdf/ URLs continue serving the original PDFs.
+  Keep both mappings when updating work; do not remove compatibility URLs casually.
+  The deployment workflow watches the script and publication data for changes.
+- Keeping shortened abstracts is the owner's choice; this does not claim full
+  compliance with Scholar's complete-abstract landing-page requirements.
+- Before release, check key associations, all authors, exact publication details,
+  escaping, and existing PDF targets. Do not build/run the site locally. After an
+  explicitly approved deployment, inspect generated blocks, metadata, links, and
+  their absence on non-paper pages. Scholar recrawling and snippet replacement
+  are not guaranteed by these changes or Search Console requests.

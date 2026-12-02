@@ -1,0 +1,84 @@
+{
+  "bukhari2026evaluatar": {
+    "title": "EvaluatAR: A Cross-Device Evaluation Framework for Rapid Prototyping of Bystander PETs in AR",
+    "authors": [
+      "Syed Ibrahim Mustafa Shah Bukhari",
+      "Matthew Corbett",
+      "Bo Ji",
+      "Brendan David-John"
+    ],
+    "year": "2026",
+    "venue": "Proceedings on Privacy Enhancing Technologies",
+    "type": "journal",
+    "firstpage": "947",
+    "lastpage": "963",
+    "doi": "10.56553/popets-2026-0153",
+    "volume": "2026",
+    "issue": "4",
+    "project_url": "/projects/01_evaluatar/",
+    "legacy_project_url": "/projects/01_evaluatar.html",
+    "source_pdf": "/assets/pdf/evaluatar-popets-2026.pdf",
+    "pdf_url": "/projects/01_evaluatar/evaluatar-popets-2026.pdf"
+  },
+  "bukhari2025rethinking": {
+    "title": "Rethinking Privacy Indicators in Extended Reality: Multimodal Design for Situationally Impaired Bystanders",
+    "authors": [
+      "Syed Ibrahim Mustafa Shah Bukhari",
+      "Maha Sajid",
+      "Bo Ji",
+      "Brendan David-John"
+    ],
+    "year": "2025",
+    "venue": "IEEE International Symposium on Mixed and Augmented Reality Adjunct",
+    "type": "conference",
+    "firstpage": "265",
+    "lastpage": "272",
+    "doi": "10.1109/ISMAR-Adjunct68609.2025.00059",
+    "project_url": "/projects/03_rethinking_privacy_indicators/",
+    "legacy_project_url": "/projects/03_rethinking_privacy_indicators.html",
+    "source_pdf": "/assets/pdf/rethinking-privacy-indicators-ismar-2025.pdf",
+    "pdf_url": "/projects/03_rethinking_privacy_indicators/rethinking-privacy-indicators-ismar-2025.pdf"
+  },
+  "sajid2025juststop": {
+    "title": "“Just stop doing everything for now!”: Understanding Security Attacks in Remote Collaborative Mixed Reality",
+    "authors": [
+      "Maha Sajid",
+      "Syed Ibrahim Mustafa Shah Bukhari",
+      "Bo Ji",
+      "Brendan David-John"
+    ],
+    "year": "2025",
+    "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "type": "conference",
+    "firstpage": "623",
+    "lastpage": "633",
+    "doi": "10.1109/VR59515.2025.00085",
+    "project_url": "/projects/04_remote_collaborative_mr_security/",
+    "legacy_project_url": "/projects/04_remote_collaborative_mr_security.html",
+    "source_pdf": "/assets/pdf/remote-collaborative-mr-security-ieee-vr-2025.pdf",
+    "pdf_url": "/projects/04_remote_collaborative_mr_security/remote-collaborative-mr-security-ieee-vr-2025.pdf"
+  },
+  "ramirezsaffy2024visceral": {
+    "title": "Visceral Interfaces for Privacy Awareness of Eye Tracking in VR",
+    "authors": [
+      "G. Nikki Ramirez-Saffy",
+      "Pratheep Kumar Chelladurai",
+      "Alances Vargas",
+      "Ibrahim Bukhari",
+      "Evan Selinger",
+      "Shaun Foster",
+      "Brittan Heller",
+      "Brendan David-John"
+    ],
+    "year": "2024",
+    "venue": "IEEE International Symposium on Mixed and Augmented Reality",
+    "type": "conference",
+    "firstpage": "396",
+    "lastpage": "405",
+    "doi": "10.1109/ISMAR62088.2024.00054",
+    "project_url": "/projects/06_visceral_interfaces/",
+    "legacy_project_url": "/projects/06_visceral_interfaces.html",
+    "source_pdf": "/assets/pdf/visceral-interfaces-ismar-2024.pdf",
+    "pdf_url": "/projects/06_visceral_interfaces/visceral-interfaces-ismar-2024.pdf"
+  }
+}

@@ -1,5 +1,7 @@
 ---
 layout: page
+publication_key: bukhari2026evaluatar
+permalink: /projects/01_evaluatar/
 title: EvaluatAR
 # Metadata only; update with project scope/status changes. See SEO.md.
 seo_title: "EvaluatAR: Efficient Standardized Cross-Device AR Privacy-Enhancing Technologies (PETs) Evaluation | Syed Ibrahim Mustafa Shah Bukhari"
@@ -18,6 +20,8 @@ site_visible: true
 category: research
 related_publications: false
 ---
+
+{% include publication_details.liquid %}
 
 **Topics:** Privacy-enhancing technologies (PETs), bystander privacy, evaluation framework  
 
@@ -43,7 +47,7 @@ related_publications: false
 
 ## Resources
 
-- [Paper PDF]({{ '/assets/pdf/evaluatar-popets-2026.pdf' | relative_url }})
+- [Paper PDF]({{ site.data.publications[page.publication_key].pdf_url | relative_url }})
 - [DOI](https://doi.org/10.56553/popets-2026-0153)
 - [Presentation](https://youtu.be/pggUk6OAchM)
 - [Artifacts](https://github.com/SIMSB-99/EvaluatAR/tree/8663580155115113e95e94e2e854855f02c7b4a2)

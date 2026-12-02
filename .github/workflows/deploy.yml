@@ -10,6 +10,8 @@ on:
       - "**.bib"
       - "**.html"
       - "**.js"
+      - ".github/scripts/**"
+      - "_data/publications.json"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
@@ -37,6 +39,8 @@ on:
       - "**.bib"
       - "**.html"
       - "**.js"
+      - ".github/scripts/**"
+      - "_data/publications.json"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
@@ -97,6 +101,8 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+      - name: Publish project PDFs and legacy page redirects
+        run: node .github/scripts/publish-project-pdfs.cjs
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss

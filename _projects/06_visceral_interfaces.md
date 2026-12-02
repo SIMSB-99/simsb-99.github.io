@@ -1,5 +1,7 @@
 ---
 layout: page
+publication_key: ramirezsaffy2024visceral
+permalink: /projects/06_visceral_interfaces/
 title: Visceral Interfaces for Eye-Tracking Privacy Awareness in VR
 # Metadata only; update with project scope/status changes. See SEO.md.
 seo_title: "Eye-Tracking Privacy Awareness in VR | Syed Ibrahim Mustafa Shah Bukhari"
@@ -19,6 +21,8 @@ category: research
 related_publications: false
 ---
 
+{% include publication_details.liquid %}
+
 **Topics:** privacy notice, virtual reality, eye tracking  
 
 ## Abstract
@@ -35,7 +39,7 @@ related_publications: false
 
 ## Resources
 
-- [Paper PDF]({{ '/assets/pdf/visceral-interfaces-ismar-2024.pdf' | relative_url }})
+- [Paper PDF]({{ site.data.publications[page.publication_key].pdf_url | relative_url }})
 - [DOI](https://doi.org/10.1109/ISMAR62088.2024.00054)
 - [Supplementary Material]({{ '/assets/pdf/visceral-interfaces-ismar-2024-supplementary.pdf' | relative_url }})
 - [Artifacts](https://version.cs.vt.edu/privateeye/visceral-notices)

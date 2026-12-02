@@ -1,5 +1,7 @@
 ---
 layout: page
+publication_key: sajid2025juststop
+permalink: /projects/04_remote_collaborative_mr_security/
 title: Security Attacks in Remote Collaborative Mixed Reality
 # Metadata only; update with project scope/status changes. See SEO.md.
 seo_title: "Security Attacks in Collaborative Mixed Reality | Syed Ibrahim Mustafa Shah Bukhari"
@@ -19,6 +21,8 @@ category: research
 related_publications: false
 ---
 
+{% include publication_details.liquid %}
+
 **Topics:** Human computer interaction (HCI), interaction paradigms, mixed/augmented reality, human and societal aspects of security and privacy  
 
 ## Abstract
@@ -36,7 +40,7 @@ related_publications: false
 
 ## Resources
 
-- [Paper PDF]({{ '/assets/pdf/remote-collaborative-mr-security-ieee-vr-2025.pdf' | relative_url }})
+- [Paper PDF]({{ site.data.publications[page.publication_key].pdf_url | relative_url }})
 - [DOI](https://doi.org/10.1109/VR59515.2025.00085)
 - [Presentation](https://www.youtube.com/watch?v=tfEGtoCRmb4)
 - [Artifacts](https://github.com/mahasajid/MRattack)

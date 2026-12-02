@@ -1,0 +1,8 @@
+{% assign publication = site.data.publications[page.publication_key] %}
+{% if publication %}
+<p>
+  <strong>Publication:</strong> {{ publication.title | escape }}<br>
+  <strong>Authors:</strong> {{ publication.authors | join: ', ' | escape }}<br>
+  <strong>Venue:</strong> {{ publication.venue | escape }}, {{ publication.year | escape }}{% if publication.volume %}, volume {{ publication.volume | escape }}{% endif %}{% if publication.issue %}, issue {{ publication.issue | escape }}{% endif %}, pages {{ publication.firstpage | escape }}–{{ publication.lastpage | escape }}
+</p>
+{% endif %}

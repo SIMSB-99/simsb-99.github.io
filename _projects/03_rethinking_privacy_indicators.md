@@ -1,5 +1,7 @@
 ---
 layout: page
+publication_key: bukhari2025rethinking
+permalink: /projects/03_rethinking_privacy_indicators/
 title: Rethinking Privacy Indicators in Extended Reality
 # Metadata only; update with project scope/status changes. See SEO.md.
 seo_title: "Accessible Multimodal XR Privacy Indicators for Situationally Impaired Bystanders | Syed Ibrahim Mustafa Shah Bukhari"
@@ -20,6 +22,8 @@ category: research
 related_publications: false
 ---
 
+{% include publication_details.liquid %}
+
 **Topics:** Bystander privacy, privacy indicators, situational impairment, inclusive design  
 
 ## Abstract
@@ -37,7 +41,7 @@ related_publications: false
 
 ## Resources
 
-- [Paper PDF]({{ '/assets/pdf/rethinking-privacy-indicators-ismar-2025.pdf' | relative_url }})
+- [Paper PDF]({{ site.data.publications[page.publication_key].pdf_url | relative_url }})
 - [DOI](https://doi.org/10.1109/ISMAR-Adjunct68609.2025.00059)
 - [Supplementary Material](https://zenodo.org/records/18612884)
 - [Artifacts](https://zenodo.org/records/18612884)
