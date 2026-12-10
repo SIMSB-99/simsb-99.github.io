@@ -8,4 +8,4 @@ site_visible: true
 tags: [Service]
 ---
 
-Served as a reviewer for the **[ACM Symposium on Eye Tracking Research & Applications (ETRA 2027)](https://etra.acm.org/2027/)**.
+Served as a reviewer for the **ACM Symposium on Eye Tracking Research & Applications (ETRA 2027)**.

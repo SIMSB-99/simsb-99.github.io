@@ -15,7 +15,7 @@ abstract: >
   trials, compare privacy–performance trade-offs, and revisit edge cases without repeatedly recreating live
   human interactions. Three case studies demonstrate cross-device evaluation, support for both implicit and
   explicit privacy mechanisms, and rapid debugging of failures under identical inputs.
-importance: 1
+importance: 2
 site_visible: true
 category: research
 related_publications: false

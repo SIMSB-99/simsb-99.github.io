@@ -123,4 +123,8 @@ Use its existing project summary for tiles and the page Abstract. The central
 PDF is `assets/pdf/privise-bench-preprint.pdf`; deployment publishes a copy beside
 the project and preserves the old .html address using the same mechanism as other
 papers. Add verified page ranges only if appropriate to a later published version.
-Homepage selection remains opt-in; PriVisE-Bench currently has selected=false.
+Homepage selection remains opt-in. PriVisE-Bench is selected first; Visceral Interfaces
+remains public but is deselected on the homepage to retain four selected papers.
+Its page-one figure is extracted to `assets/img/publication_preview/privise.webp`
+and shared by project tiles, Publications, and Select Publications. Refresh this
+asset from the paper when its figure changes, preserving aspect ratio and zoom.

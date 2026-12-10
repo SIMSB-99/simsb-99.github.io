@@ -23,7 +23,7 @@ related_publications: false
 
 {% include publication_details.liquid %}
 
-**Topics:** privacy notice, virtual reality, eye tracking  
+**Topics:** Privacy notice, virtual reality, eye tracking
 
 ## Abstract
 

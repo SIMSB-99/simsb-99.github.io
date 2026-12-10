@@ -6,9 +6,10 @@ title: PriVisE-Bench
 # Metadata only; keep aligned with the public preprint. See SEO.md.
 seo_title: "PriVisE-Bench: Human-Grounded Contextual Privacy Reasoning in Vision-Language Models | Syed Ibrahim Mustafa Shah Bukhari"
 seo_description: "PriVisE-Bench evaluates whether vision-language models’ whole-scene privacy judgments and reasoning align with human expectations across 1,069 images and 14 models."
+img: assets/img/publication_preview/privise.webp
 abstract: >
   Vision-language models can identify privacy-sensitive scenes without understanding the human concerns that make them sensitive. PriVisE-Bench evaluates whether models’ whole-scene privacy judgments and reasoning align with human expectations. The benchmark contains 1,069 images validated by three privacy and HCI experts. Across 14 models and 326,788 evaluation trials, few-shot examples and taxonomy guidance improve privacy-label prediction, but reasoning alignment remains challenging. Under few-shot taxonomy-guided prompting, 32.9% of predictions identify the correct privacy label while selecting a different rationale from humans. These findings reveal a privacy-reasoning gap: a model can appear correct while addressing the wrong human concern.
-importance: 2
+importance: 1
 site_visible: true
 category: research
 related_publications: false
