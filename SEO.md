@@ -78,7 +78,7 @@ remain separate proposals requiring authorization.
 
 ## Scholarly publication pages (December 2026)
 
-- Four published-paper projects set `publication_key` to their exact BibTeX key.
+- Published-paper and public-preprint projects set `publication_key` to their exact BibTeX key.
   The shared bibliography layout finds these projects and links publication titles
   to them on both the homepage and Publications page. Unassociated entries retain
   their existing plain titles; hidden projects are not linked.
@@ -95,7 +95,7 @@ remain separate proposals requiring authorization.
   tags only for associated projects. Approved general SEO titles remain separate.
   Directory pages and the homepage must not receive single-paper citation tags.
 - Maintain each paper PDF only in `assets/pdf/`. Publication data records
-  `source_pdf`, `pdf_url`, `project_url`, and `legacy_project_url`. The four
+  `source_pdf`, `pdf_url`, `project_url`, and `legacy_project_url`. Associated
   project permalinks use their existing slugs with a trailing slash. After Jekyll,
   `.github/scripts/publish-project-pdfs.cjs` copies each source beside its generated
   project index and checks byte equality with the retained central PDF. Never edit
@@ -112,3 +112,15 @@ remain separate proposals requiring authorization.
   explicitly approved deployment, inspect generated blocks, metadata, links, and
   their absence on non-paper pages. Scholar recrawling and snippet replacement
   are not guaranteed by these changes or Search Console requests.
+
+## Public preprints
+
+PriVisE-Bench is public as arXiv:2612.06516 (2026), key `bukhari2026privise`.
+The earlier hidden AAAI 2027/under-review entry is superseded. Keep preprint
+status explicit; do not imply conference acceptance. Its data uses `type: preprint`
+and an arXiv identifier; no conference or page-range metadata is emitted.
+Use its existing project summary for tiles and the page Abstract. The central
+PDF is `assets/pdf/privise-bench-preprint.pdf`; deployment publishes a copy beside
+the project and preserves the old .html address using the same mechanism as other
+papers. Add verified page ranges only if appropriate to a later published version.
+Homepage selection remains opt-in; PriVisE-Bench currently has selected=false.

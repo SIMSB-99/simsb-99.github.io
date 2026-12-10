@@ -8,11 +8,14 @@
 {% for author in publication.authors %}
 <meta name="citation_author" content="{{ author | escape }}">
 {% endfor %}
-<meta name="citation_publication_date" content="{{ publication.year | escape }}">
+<meta name="citation_publication_date" content="{{ publication.publication_date | default: publication.year | escape }}">
 {% if publication.type == 'journal' %}
 <meta name="citation_journal_title" content="{{ publication.venue | escape }}">
-{% else %}
+{% elsif publication.type == 'conference' %}
 <meta name="citation_conference_title" content="{{ publication.venue | escape }}">
+{% endif %}
+{% if publication.arxiv %}
+<meta name="citation_arxiv_id" content="{{ publication.arxiv | escape }}">
 {% endif %}
 {% if publication.volume %}
 <meta name="citation_volume" content="{{ publication.volume | escape }}">
@@ -20,8 +23,10 @@
 {% if publication.issue %}
 <meta name="citation_issue" content="{{ publication.issue | escape }}">
 {% endif %}
+{% if publication.firstpage and publication.lastpage %}
 <meta name="citation_firstpage" content="{{ publication.firstpage | escape }}">
 <meta name="citation_lastpage" content="{{ publication.lastpage | escape }}">
+{% endif %}
 <meta name="citation_pdf_url" content="{{ publication.pdf_url | absolute_url | escape }}">
 <meta name="citation_doi" content="{{ publication.doi | escape }}">
 {% endif %}

@@ -80,5 +80,24 @@
     "legacy_project_url": "/projects/06_visceral_interfaces.html",
     "source_pdf": "/assets/pdf/visceral-interfaces-ismar-2024.pdf",
     "pdf_url": "/projects/06_visceral_interfaces/visceral-interfaces-ismar-2024.pdf"
+  },
+  "bukhari2026privise": {
+    "title": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
+    "authors": [
+      "Syed Ibrahim Mustafa Shah Bukhari",
+      "Amulya Chinnala",
+      "Bo Ji",
+      "Brendan David-John"
+    ],
+    "year": "2026",
+    "publication_date": "2026/12/03",
+    "venue": "arXiv preprint arXiv:2612.06516",
+    "type": "preprint",
+    "arxiv": "2612.06516",
+    "doi": "10.48550/arXiv.2612.06516",
+    "project_url": "/projects/02_privise_bench/",
+    "legacy_project_url": "/projects/02_privise_bench.html",
+    "source_pdf": "/assets/pdf/privise-bench-preprint.pdf",
+    "pdf_url": "/projects/02_privise_bench/privise-bench-preprint.pdf"
   }
 }
